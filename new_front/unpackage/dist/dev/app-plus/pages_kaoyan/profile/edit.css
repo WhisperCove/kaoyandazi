@@ -1,0 +1,31 @@
+
+.container {
+    padding: 20px;
+    background-color: #fff;
+    height: 100%;
+}
+.form-item {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+.label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+}
+.input {
+    font-size: 16px;
+    height: 40px;
+}
+.picker {
+    font-size: 16px;
+    height: 40px;
+    line-height: 40px;
+}
+.save-btn {
+    background-color: #007aff;
+    color: #fff;
+    margin-top: 30px;
+    border-radius: 25px;
+}

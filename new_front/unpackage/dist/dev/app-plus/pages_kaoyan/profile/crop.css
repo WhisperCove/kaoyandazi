@@ -1,0 +1,75 @@
+
+.container {
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    display: flex;
+    flex-direction: column;
+}
+.crop-area {
+    flex: 1;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    /* Center the background image */
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+}
+.image-wrapper {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+}
+.target-image {
+    width: 100%;
+    /* Let height adjust automatically */
+}
+.movable-area {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Transparent background to let image show through */
+    background-color: transparent;
+}
+.crop-movable-view {
+    width: 250px;
+    height: 250px;
+    /* No flex centering here, we want the circle to fill the view */
+}
+.crop-circle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    /* Huge shadow to create mask effect */
+    box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.6);
+}
+.footer {
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #1a1a1a;
+    padding-bottom: 20px; /* Safe area padding */
+    z-index: 100; /* Ensure footer is above the shadow */
+}
+.btn {
+    width: 100px;
+    height: 40px;
+    font-size: 16px;
+    line-height: 40px;
+    border-radius: 20px;
+}
+.cancel {
+    background-color: #333;
+    color: #fff;
+}
+.save {
+    background-color: #007aff;
+    color: #fff;
+}

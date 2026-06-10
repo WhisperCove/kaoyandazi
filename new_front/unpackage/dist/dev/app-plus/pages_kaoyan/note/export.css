@@ -1,0 +1,120 @@
+
+.container {
+    background-color: #F5F7FA;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.custom-navbar {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background-color: #fff;
+      border-bottom: 1px solid #eee;
+}
+.nav-icon {
+      font-size: 24px;
+      color: #333;
+      padding: 10px;
+}
+.nav-title {
+      font-size: 18px;
+      font-weight: 600;
+}
+.preview-area {
+      flex: 1;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      overflow-y: auto;
+}
+.a4-container {
+      width: 90%; /* Scale down a bit for better preview */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-bottom: 20px;
+}
+.a4-paper-wrapper {
+      width: 100%;
+      margin-bottom: 10px; /* Space between pages */
+}
+.a4-paper {
+      width: 100%;
+      /* A4 Ratio: 210mm / 297mm ≈ 0.707 */
+      aspect-ratio: 0.707;
+      background-color: #fff;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 30px; /* Adjusted margin */
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box; /* Ensure padding doesn't affect width */
+}
+.page-footer {
+      margin-top: auto;
+      display: flex;
+      justify-content: center;
+      padding-top: 20px;
+}
+.page-num {
+      font-size: 12px;
+      color: #999;
+}
+.paper-header {
+      margin-bottom: 20px;
+}
+.paper-title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-align: center;
+}
+.paper-meta {
+      font-size: 12px;
+      color: #666;
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+}
+.paper-line {
+      height: 1px;
+      background-color: #333;
+      width: 100%;
+}
+.paper-content {
+      flex: 1;
+}
+.paper-text {
+      font-size: 11px; /* Match WPS small text size in preview */
+      line-height: 1.5; /* Match edit page */
+      color: #333;
+      white-space: pre-wrap;
+      word-break: break-all;
+}
+.footer-action {
+      background-color: #fff;
+      padding: 20px;
+      padding-bottom: 40px;
+      border-top: 1px solid #eee;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+}
+.info-text {
+      display: flex;
+      flex-direction: row;
+      gap: 20px;
+      margin-bottom: 15px;
+      font-size: 14px;
+      color: #666;
+}
+.download-btn {
+      width: 80%;
+      background-color: #007aff;
+      color: #fff;
+      border-radius: 25px;
+      font-size: 16px;
+      font-weight: 600;
+}

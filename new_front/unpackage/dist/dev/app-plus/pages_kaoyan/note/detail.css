@@ -1,0 +1,99 @@
+
+.container {
+    background-color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.custom-navbar {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      background-color: #fff;
+      border-bottom: 1px solid #eee;
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+}
+.nav-icon {
+      font-size: 24px;
+	  width: 24px;
+	  height: 24px;
+      color: #333;
+      /* padding: 10px; */
+}
+.nav-title {
+      font-size: 18px;
+      font-weight: 600;
+}
+.content-body {
+      padding: 20px;
+      padding-bottom: 80px; /* Space for FAB */
+}
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+.meta-row {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      margin-bottom: 25px;
+}
+.date {
+    font-size: 14px;
+    color: #999;
+    margin-right: 15px;
+}
+.category-tag {
+      font-size: 12px;
+      color: #007aff;
+      background-color: #f0f8ff;
+      padding: 2px 8px;
+      border-radius: 4px;
+}
+.content-area {
+      display: flex;
+      flex-direction: column;
+}
+.content-text {
+      font-size: 16px;
+      line-height: 1.8;
+      color: #333;
+      margin-bottom: 10px;
+}
+.content-image {
+      width: 100%;
+      border-radius: 8px;
+      margin: 10px 0;
+}
+.loading {
+    align-items: center;
+    margin-top: 50px;
+}
+.export-btn {
+      position: fixed;
+      bottom: 40px;
+      right: 30px;
+      width: 56px;
+      height: 56px;
+      background-color: #e4e4e4; /* Orange theme */
+      border-radius: 28px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 4px 15px rgba(218, 218, 218, 0.4);
+      z-index: 99;
+}
+.export-icon {
+      font-size: 28px;
+      color: #fff;
+	  width: 28px;
+	  height: 28px;
+}

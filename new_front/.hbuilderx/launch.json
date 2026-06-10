@@ -1,0 +1,11 @@
+{
+    "version" : "1.0",
+    "configurations" : [
+        {
+            "customPlaygroundType" : "device",
+            "localRepoPath" : "F:/Desktop/半成品/考研圈/new_front",
+            "playground" : "standard",
+            "type" : "uni-app:app-android"
+        }
+    ]
+}
